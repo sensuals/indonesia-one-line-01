@@ -4,9 +4,9 @@
 import os
 
 ENTRY = (
-    "In Indonesia, swim beside a whale shark in Saleh Bay while fishermen "
-    "toss shrimp from their boat — the giant opens its mouth for breakfast, "
-    "not for you; book a place on the boat."
+    "In Indonesia, swim beside a Saleh Bay whale shark while fishermen toss "
+    "shrimp — its spotted flank brushes your mask, mouth open for breakfast, "
+    "not for you; book their boat at dawn."
 )
 
 
