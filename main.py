@@ -6,7 +6,7 @@ import os
 ENTRY = (
     "In Indonesia, swim beside a Saleh Bay whale shark while fishermen toss "
     "shrimp — its spotted flank brushes your mask, mouth open for breakfast, "
-    "not for you; book their boat at dawn."
+    "not for you; book their dawn boat, worth your flight."
 )
 
 
